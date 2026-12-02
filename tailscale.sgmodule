@@ -1,0 +1,12 @@
+#!name=Tailscale 直连规则
+#!desc=Tailscale 流量直连（走 Tailscale 隧道），控制面走代理。解决 Shadowrocket 内置 Tailscale 与代理共存时的路由问题。
+#!author=Qaz
+
+[Rule]
+IP-CIDR,100.64.0.0/10,DIRECT,no-resolve
+DOMAIN-SUFFIX,tailscale.com,PROXY
+DOMAIN-SUFFIX,log.tailscale.io,PROXY
+
+
+
+
